@@ -1,4 +1,4 @@
 date=2026-12-09
-seq=335
-ts=1796840118
-scope=template-engine
+seq=336
+ts=1796840123
+scope=markdown-ast
